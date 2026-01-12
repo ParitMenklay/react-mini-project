@@ -1,7 +1,8 @@
+import MovieSurveyCard from "./components/MovieSurveyCard";
 function App() {
   return (
     <>
-      <h1 className="text-3xl font-bold underline">react-mini-project</h1>
+      <MovieSurveyCard></MovieSurveyCard>
     </>
   );
 }
